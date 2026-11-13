@@ -5,14 +5,14 @@ public class BuyMenu : MonoBehaviour
 {
     public GameObject canvas;
     public GameObject[] turretPrefabs;
-    private int turretLevel;
+    private int turretLevel = 0;
     public TextMeshProUGUI buttonText;
 
-    
-    
+
+
     void Start()
     {
-        
+
     }
 
     // Update is called once per frame
@@ -39,14 +39,32 @@ public class BuyMenu : MonoBehaviour
 
     public void BuyTurret()
     {
-        for(int i =0; i< turretPrefabs.Length; i++)
+        for (int i = 0; i < turretPrefabs.Length; i++)
         {
+            if (i == turretLevel)
             {
                 turretPrefabs[i].SetActive(true);
             }
+            else
+            {
+                turretPrefabs[i].SetActive(false);
+            }
+        
         }
         
+        if (turretLevel < turretPrefabs.Length - 1)
+        {
+
+            turretLevel++;
 
 
+        
+        
+        }
+
+    
+    
     }
+
+
 }
