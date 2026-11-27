@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1959319751492953501}
-  - component: {fileID: 1163544412118396930}
+  - component: {fileID: 7640750966251858178}
   m_Layer: 0
   m_Name: Spawner
   m_TagString: Untagged
@@ -32,7 +32,7 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1163544412118396930
+--- !u!114 &7640750966251858178
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -44,6 +44,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: efbb3bae693300e46b99c434ec307a92, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  enemy: {fileID: 2178942908373826747, guid: daa83737f1983bd41a0eeb020af84aa6, type: 3}
-  spawnRate: 3
+  enemy: {fileID: 0}
+  spawnRate: 0
   target: {fileID: 0}
